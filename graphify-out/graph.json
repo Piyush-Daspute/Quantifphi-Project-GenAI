@@ -1,0 +1,2623 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "cleaner.py",
+      "file_type": "code",
+      "source_file": "backend/cleaner.py",
+      "source_location": "L1",
+      "id": "backend_cleaner_py",
+      "community": 4,
+      "norm_label": "cleaner.py"
+    },
+    {
+      "label": "clean_data()",
+      "file_type": "code",
+      "source_file": "backend/cleaner.py",
+      "source_location": "L4",
+      "id": "backend_cleaner_clean_data",
+      "community": 4,
+      "norm_label": "clean_data()"
+    },
+    {
+      "label": "DataFrame",
+      "file_type": "code",
+      "source_file": "backend/cleaner.py",
+      "source_location": "L4",
+      "id": "backend_cleaner_py_dataframe",
+      "community": 4,
+      "norm_label": "dataframe"
+    },
+    {
+      "label": "Cleans and normalizes the employee dataset.",
+      "file_type": "rationale",
+      "source_file": "backend/cleaner.py",
+      "source_location": "L5",
+      "id": "backend_cleaner_rationale_5",
+      "community": 4,
+      "norm_label": "cleans and normalizes the employee dataset."
+    },
+    {
+      "label": "features.py",
+      "file_type": "code",
+      "source_file": "backend/features.py",
+      "source_location": "L1",
+      "id": "backend_features_py",
+      "community": 4,
+      "norm_label": "features.py"
+    },
+    {
+      "label": "generate_features()",
+      "file_type": "code",
+      "source_file": "backend/features.py",
+      "source_location": "L4",
+      "id": "backend_features_generate_features",
+      "community": 4,
+      "norm_label": "generate_features()"
+    },
+    {
+      "label": "DataFrame",
+      "file_type": "code",
+      "source_file": "backend/features.py",
+      "source_location": "L4",
+      "id": "backend_features_py_dataframe",
+      "community": 4,
+      "norm_label": "dataframe"
+    },
+    {
+      "label": "Derives new columns for the employee dataset.",
+      "file_type": "rationale",
+      "source_file": "backend/features.py",
+      "source_location": "L5",
+      "id": "backend_features_rationale_5",
+      "community": 4,
+      "norm_label": "derives new columns for the employee dataset."
+    },
+    {
+      "label": "llm.py",
+      "file_type": "code",
+      "source_file": "backend/llm.py",
+      "source_location": "L1",
+      "id": "backend_llm_py",
+      "community": 1,
+      "norm_label": "llm.py"
+    },
+    {
+      "label": "parse_json()",
+      "file_type": "code",
+      "source_file": "backend/llm.py",
+      "source_location": "L13",
+      "id": "backend_llm_parse_json",
+      "community": 1,
+      "norm_label": "parse_json()"
+    },
+    {
+      "label": "str",
+      "file_type": "code",
+      "source_file": "backend/llm.py",
+      "source_location": "L13",
+      "id": "backend_llm_py_str",
+      "community": 1,
+      "norm_label": "str"
+    },
+    {
+      "label": "query_llm()",
+      "file_type": "code",
+      "source_file": "backend/llm.py",
+      "source_location": "L23",
+      "id": "backend_llm_query_llm",
+      "community": 1,
+      "norm_label": "query_llm()"
+    },
+    {
+      "label": "bool",
+      "file_type": "code",
+      "source_file": "backend/llm.py",
+      "source_location": "L23",
+      "id": "bool",
+      "community": 1,
+      "norm_label": "bool"
+    },
+    {
+      "label": "generate_section_1_insights()",
+      "file_type": "code",
+      "source_file": "backend/llm.py",
+      "source_location": "L54",
+      "id": "backend_llm_generate_section_1_insights",
+      "community": 1,
+      "norm_label": "generate_section_1_insights()"
+    },
+    {
+      "label": "DataFrame",
+      "file_type": "code",
+      "source_file": "backend/llm.py",
+      "source_location": "L54",
+      "id": "backend_llm_py_dataframe",
+      "community": 1,
+      "norm_label": "dataframe"
+    },
+    {
+      "label": "generate_section_2_insights()",
+      "file_type": "code",
+      "source_file": "backend/llm.py",
+      "source_location": "L82",
+      "id": "backend_llm_generate_section_2_insights",
+      "community": 1,
+      "norm_label": "generate_section_2_insights()"
+    },
+    {
+      "label": "generate_section_3_insights()",
+      "file_type": "code",
+      "source_file": "backend/llm.py",
+      "source_location": "L104",
+      "id": "backend_llm_generate_section_3_insights",
+      "community": 1,
+      "norm_label": "generate_section_3_insights()"
+    },
+    {
+      "label": "generate_section_4_7_insights()",
+      "file_type": "code",
+      "source_file": "backend/llm.py",
+      "source_location": "L125",
+      "id": "backend_llm_generate_section_4_7_insights",
+      "community": 1,
+      "norm_label": "generate_section_4_7_insights()"
+    },
+    {
+      "label": "run_all_llm_insights()",
+      "file_type": "code",
+      "source_file": "backend/llm.py",
+      "source_location": "L143",
+      "id": "backend_llm_run_all_llm_insights",
+      "community": 1,
+      "norm_label": "run_all_llm_insights()"
+    },
+    {
+      "label": "generate_chat_response()",
+      "file_type": "code",
+      "source_file": "backend/llm.py",
+      "source_location": "L174",
+      "id": "backend_llm_generate_chat_response",
+      "community": 1,
+      "norm_label": "generate_chat_response()"
+    },
+    {
+      "label": "Safely parse JSON that might be wrapped in markdown blocks.",
+      "file_type": "rationale",
+      "source_file": "backend/llm.py",
+      "source_location": "L14",
+      "id": "backend_llm_rationale_14",
+      "community": 1,
+      "norm_label": "safely parse json that might be wrapped in markdown blocks."
+    },
+    {
+      "label": "Sends a prompt to the local Ollama LLM and attempts fallbacks if the primary mod",
+      "file_type": "rationale",
+      "source_file": "backend/llm.py",
+      "source_location": "L24",
+      "id": "backend_llm_rationale_24",
+      "community": 1,
+      "norm_label": "sends a prompt to the local ollama llm and attempts fallbacks if the primary mod"
+    },
+    {
+      "label": "Section 1: Performance Intelligence     Analyzes weights, anomalies, and top per",
+      "file_type": "rationale",
+      "source_file": "backend/llm.py",
+      "source_location": "L55",
+      "id": "backend_llm_rationale_55",
+      "community": 1,
+      "norm_label": "section 1: performance intelligence     analyzes weights, anomalies, and top per"
+    },
+    {
+      "label": "Section 2: Training & Development",
+      "file_type": "rationale",
+      "source_file": "backend/llm.py",
+      "source_location": "L83",
+      "id": "backend_llm_rationale_83",
+      "community": 1,
+      "norm_label": "section 2: training & development"
+    },
+    {
+      "label": "Section 3: Soft Skills Clustering",
+      "file_type": "rationale",
+      "source_file": "backend/llm.py",
+      "source_location": "L105",
+      "id": "backend_llm_rationale_105",
+      "community": 1,
+      "norm_label": "section 3: soft skills clustering"
+    },
+    {
+      "label": "Sections 4-7: Projects, Attrition, Comp, Hiring",
+      "file_type": "rationale",
+      "source_file": "backend/llm.py",
+      "source_location": "L126",
+      "id": "backend_llm_rationale_126",
+      "community": 1,
+      "norm_label": "sections 4-7: projects, attrition, comp, hiring"
+    },
+    {
+      "label": "Takes a natural language question and generates an answer using the LLM.     (Id",
+      "file_type": "rationale",
+      "source_file": "backend/llm.py",
+      "source_location": "L175",
+      "id": "backend_llm_rationale_175",
+      "community": 1,
+      "norm_label": "takes a natural language question and generates an answer using the llm.     (id"
+    },
+    {
+      "label": "main.py",
+      "file_type": "code",
+      "source_file": "backend/main.py",
+      "source_location": "L1",
+      "id": "backend_main_py",
+      "community": 5,
+      "norm_label": "main.py"
+    },
+    {
+      "label": "ChatRequest",
+      "file_type": "code",
+      "source_file": "backend/main.py",
+      "source_location": "L32",
+      "id": "backend_main_chatrequest",
+      "community": 5,
+      "norm_label": "chatrequest"
+    },
+    {
+      "label": "BaseModel",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "id": "basemodel",
+      "community": 5,
+      "norm_label": "basemodel"
+    },
+    {
+      "label": "get_data()",
+      "file_type": "code",
+      "source_file": "backend/main.py",
+      "source_location": "L36",
+      "id": "backend_main_get_data",
+      "community": 5,
+      "norm_label": "get_data()"
+    },
+    {
+      "label": "get_kpis()",
+      "file_type": "code",
+      "source_file": "backend/main.py",
+      "source_location": "L45",
+      "id": "backend_main_get_kpis",
+      "community": 5,
+      "norm_label": "get_kpis()"
+    },
+    {
+      "label": "get_insights()",
+      "file_type": "code",
+      "source_file": "backend/main.py",
+      "source_location": "L63",
+      "id": "backend_main_get_insights",
+      "community": 5,
+      "norm_label": "get_insights()"
+    },
+    {
+      "label": "chat()",
+      "file_type": "code",
+      "source_file": "backend/main.py",
+      "source_location": "L79",
+      "id": "backend_main_chat",
+      "community": 5,
+      "norm_label": "chat()"
+    },
+    {
+      "label": "Returns the processed employee data (limited to 1000 rows for performance).",
+      "file_type": "rationale",
+      "source_file": "backend/main.py",
+      "source_location": "L37",
+      "id": "backend_main_rationale_37",
+      "community": 5,
+      "norm_label": "returns the processed employee data (limited to 1000 rows for performance)."
+    },
+    {
+      "label": "Returns high-level KPIs for the dashboard.",
+      "file_type": "rationale",
+      "source_file": "backend/main.py",
+      "source_location": "L46",
+      "id": "backend_main_rationale_46",
+      "community": 5,
+      "norm_label": "returns high-level kpis for the dashboard."
+    },
+    {
+      "label": "Returns the pre-generated LLM narratives and ML insights.",
+      "file_type": "rationale",
+      "source_file": "backend/main.py",
+      "source_location": "L64",
+      "id": "backend_main_rationale_64",
+      "community": 5,
+      "norm_label": "returns the pre-generated llm narratives and ml insights."
+    },
+    {
+      "label": "Processes a natural language question and returns an LLM response.",
+      "file_type": "rationale",
+      "source_file": "backend/main.py",
+      "source_location": "L80",
+      "id": "backend_main_rationale_80",
+      "community": 5,
+      "norm_label": "processes a natural language question and returns an llm response."
+    },
+    {
+      "label": "models.py",
+      "file_type": "code",
+      "source_file": "backend/models.py",
+      "source_location": "L1",
+      "id": "backend_models_py",
+      "community": 3,
+      "norm_label": "models.py"
+    },
+    {
+      "label": "run_ols_regression()",
+      "file_type": "code",
+      "source_file": "backend/models.py",
+      "source_location": "L10",
+      "id": "backend_models_run_ols_regression",
+      "community": 3,
+      "norm_label": "run_ols_regression()"
+    },
+    {
+      "label": "DataFrame",
+      "file_type": "code",
+      "source_file": "backend/models.py",
+      "source_location": "L10",
+      "id": "backend_models_py_dataframe",
+      "community": 3,
+      "norm_label": "dataframe"
+    },
+    {
+      "label": "str",
+      "file_type": "code",
+      "source_file": "backend/models.py",
+      "source_location": "L10",
+      "id": "backend_models_py_str",
+      "community": 3,
+      "norm_label": "str"
+    },
+    {
+      "label": "float",
+      "file_type": "code",
+      "source_file": "backend/models.py",
+      "source_location": "L10",
+      "id": "float",
+      "community": 3,
+      "norm_label": "float"
+    },
+    {
+      "label": "run_kmeans_clustering()",
+      "file_type": "code",
+      "source_file": "backend/models.py",
+      "source_location": "L38",
+      "id": "backend_models_run_kmeans_clustering",
+      "community": 3,
+      "norm_label": "run_kmeans_clustering()"
+    },
+    {
+      "label": "run_attrition_prediction()",
+      "file_type": "code",
+      "source_file": "backend/models.py",
+      "source_location": "L51",
+      "id": "backend_models_run_attrition_prediction",
+      "community": 3,
+      "norm_label": "run_attrition_prediction()"
+    },
+    {
+      "label": "run_anomaly_detection()",
+      "file_type": "code",
+      "source_file": "backend/models.py",
+      "source_location": "L76",
+      "id": "backend_models_run_anomaly_detection",
+      "community": 3,
+      "norm_label": "run_anomaly_detection()"
+    },
+    {
+      "label": "run_compensation_equity()",
+      "file_type": "code",
+      "source_file": "backend/models.py",
+      "source_location": "L93",
+      "id": "backend_models_run_compensation_equity",
+      "community": 3,
+      "norm_label": "run_compensation_equity()"
+    },
+    {
+      "label": "run_all_models()",
+      "file_type": "code",
+      "source_file": "backend/models.py",
+      "source_location": "L121",
+      "id": "backend_models_run_all_models",
+      "community": 3,
+      "norm_label": "run_all_models()"
+    },
+    {
+      "label": "Any",
+      "file_type": "code",
+      "source_file": "backend/models.py",
+      "source_location": "L121",
+      "id": "any",
+      "community": 3,
+      "norm_label": "any"
+    },
+    {
+      "label": "Computes regression to find the contribution of each skill to Performance_Rating",
+      "file_type": "rationale",
+      "source_file": "backend/models.py",
+      "source_location": "L11",
+      "id": "backend_models_rationale_11",
+      "community": 3,
+      "norm_label": "computes regression to find the contribution of each skill to performance_rating"
+    },
+    {
+      "label": "Clusters employees on soft skills (Leadership, Teamwork, Adaptability, Creativit",
+      "file_type": "rationale",
+      "source_file": "backend/models.py",
+      "source_location": "L39",
+      "id": "backend_models_rationale_39",
+      "community": 3,
+      "norm_label": "clusters employees on soft skills (leadership, teamwork, adaptability, creativit"
+    },
+    {
+      "label": "Trains XGBoost on Employee_Resignation_Status and extracts feature importances.",
+      "file_type": "rationale",
+      "source_file": "backend/models.py",
+      "source_location": "L52",
+      "id": "backend_models_rationale_52",
+      "community": 3,
+      "norm_label": "trains xgboost on employee_resignation_status and extracts feature importances."
+    },
+    {
+      "label": "Uses Isolation Forest to find inconsistencies (e.g. high skills but low outcome)",
+      "file_type": "rationale",
+      "source_file": "backend/models.py",
+      "source_location": "L77",
+      "id": "backend_models_rationale_77",
+      "community": 3,
+      "norm_label": "uses isolation forest to find inconsistencies (e.g. high skills but low outcome)"
+    },
+    {
+      "label": "Predicts salary/benefits using Ridge regression.     Negative residuals indicate",
+      "file_type": "rationale",
+      "source_file": "backend/models.py",
+      "source_location": "L94",
+      "id": "backend_models_rationale_94",
+      "community": 3,
+      "norm_label": "predicts salary/benefits using ridge regression.     negative residuals indicate"
+    },
+    {
+      "label": "Run all ML tasks and return the modified DataFrame and insights.",
+      "file_type": "rationale",
+      "source_file": "backend/models.py",
+      "source_location": "L122",
+      "id": "backend_models_rationale_122",
+      "community": 3,
+      "norm_label": "run all ml tasks and return the modified dataframe and insights."
+    },
+    {
+      "label": "pipeline.py",
+      "file_type": "code",
+      "source_file": "backend/pipeline.py",
+      "source_location": "L1",
+      "id": "backend_pipeline_py",
+      "community": 4,
+      "norm_label": "pipeline.py"
+    },
+    {
+      "label": "run_pipeline()",
+      "file_type": "code",
+      "source_file": "backend/pipeline.py",
+      "source_location": "L9",
+      "id": "backend_pipeline_run_pipeline",
+      "community": 4,
+      "norm_label": "run_pipeline()"
+    },
+    {
+      "label": "str",
+      "file_type": "code",
+      "source_file": "backend/pipeline.py",
+      "source_location": "L9",
+      "id": "backend_pipeline_py_str",
+      "community": 4,
+      "norm_label": "str"
+    },
+    {
+      "label": "Runs the end-to-end data processing and ML modeling pipeline.",
+      "file_type": "rationale",
+      "source_file": "backend/pipeline.py",
+      "source_location": "L10",
+      "id": "backend_pipeline_rationale_10",
+      "community": 4,
+      "norm_label": "runs the end-to-end data processing and ml modeling pipeline."
+    },
+    {
+      "label": "profiler.py",
+      "file_type": "code",
+      "source_file": "backend/profiler.py",
+      "source_location": "L1",
+      "id": "backend_profiler_py",
+      "community": 7,
+      "norm_label": "profiler.py"
+    },
+    {
+      "label": "generate_profile()",
+      "file_type": "code",
+      "source_file": "backend/profiler.py",
+      "source_location": "L4",
+      "id": "backend_profiler_generate_profile",
+      "community": 7,
+      "norm_label": "generate_profile()"
+    },
+    {
+      "label": "DataFrame",
+      "file_type": "code",
+      "source_file": "backend/profiler.py",
+      "source_location": "L4",
+      "id": "backend_profiler_py_dataframe",
+      "community": 7,
+      "norm_label": "dataframe"
+    },
+    {
+      "label": "str",
+      "file_type": "code",
+      "source_file": "backend/profiler.py",
+      "source_location": "L4",
+      "id": "backend_profiler_py_str",
+      "community": 7,
+      "norm_label": "str"
+    },
+    {
+      "label": "Generates an automated HTML report for the dataset.",
+      "file_type": "rationale",
+      "source_file": "backend/profiler.py",
+      "source_location": "L5",
+      "id": "backend_profiler_rationale_5",
+      "community": 7,
+      "norm_label": "generates an automated html report for the dataset."
+    },
+    {
+      "label": "eslint.config.js",
+      "file_type": "code",
+      "source_file": "frontend/eslint.config.js",
+      "source_location": "L1",
+      "id": "frontend_eslint_config_js",
+      "community": 8,
+      "norm_label": "eslint.config.js"
+    },
+    {
+      "label": "package.json",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L1",
+      "id": "frontend_package_json",
+      "community": 2,
+      "norm_label": "package.json"
+    },
+    {
+      "label": "name",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L2",
+      "id": "frontend_package_name",
+      "community": 2,
+      "norm_label": "name"
+    },
+    {
+      "label": "private",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L3",
+      "id": "frontend_package_private",
+      "community": 2,
+      "norm_label": "private"
+    },
+    {
+      "label": "version",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L4",
+      "id": "frontend_package_version",
+      "community": 2,
+      "norm_label": "version"
+    },
+    {
+      "label": "type",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L5",
+      "id": "frontend_package_type",
+      "community": 2,
+      "norm_label": "type"
+    },
+    {
+      "label": "scripts",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L6",
+      "id": "frontend_package_scripts",
+      "community": 2,
+      "norm_label": "scripts"
+    },
+    {
+      "label": "dev",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L7",
+      "id": "frontend_package_scripts_dev",
+      "community": 2,
+      "norm_label": "dev"
+    },
+    {
+      "label": "build",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L8",
+      "id": "frontend_package_scripts_build",
+      "community": 2,
+      "norm_label": "build"
+    },
+    {
+      "label": "lint",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L9",
+      "id": "frontend_package_scripts_lint",
+      "community": 2,
+      "norm_label": "lint"
+    },
+    {
+      "label": "preview",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L10",
+      "id": "frontend_package_scripts_preview",
+      "community": 2,
+      "norm_label": "preview"
+    },
+    {
+      "label": "dependencies",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L12",
+      "id": "frontend_package_dependencies",
+      "community": 2,
+      "norm_label": "dependencies"
+    },
+    {
+      "label": "axios",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L13",
+      "id": "frontend_package_dependencies_axios",
+      "community": 2,
+      "norm_label": "axios"
+    },
+    {
+      "label": "lucide-react",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L14",
+      "id": "frontend_package_dependencies_lucide_react",
+      "community": 2,
+      "norm_label": "lucide-react"
+    },
+    {
+      "label": "plotly.js",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L15",
+      "id": "frontend_package_dependencies_plotly_js",
+      "community": 2,
+      "norm_label": "plotly.js"
+    },
+    {
+      "label": "react",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L16",
+      "id": "frontend_package_dependencies_react",
+      "community": 2,
+      "norm_label": "react"
+    },
+    {
+      "label": "react-dom",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L17",
+      "id": "frontend_package_dependencies_react_dom",
+      "community": 2,
+      "norm_label": "react-dom"
+    },
+    {
+      "label": "react-plotly.js",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L18",
+      "id": "frontend_package_dependencies_react_plotly_js",
+      "community": 2,
+      "norm_label": "react-plotly.js"
+    },
+    {
+      "label": "recharts",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L19",
+      "id": "frontend_package_dependencies_recharts",
+      "community": 2,
+      "norm_label": "recharts"
+    },
+    {
+      "label": "devDependencies",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L21",
+      "id": "frontend_package_devdependencies",
+      "community": 6,
+      "norm_label": "devdependencies"
+    },
+    {
+      "label": "@eslint/js",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L22",
+      "id": "frontend_package_devdependencies_eslint_js",
+      "community": 6,
+      "norm_label": "@eslint/js"
+    },
+    {
+      "label": "@types/react",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L23",
+      "id": "frontend_package_devdependencies_types_react",
+      "community": 6,
+      "norm_label": "@types/react"
+    },
+    {
+      "label": "@types/react-dom",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L24",
+      "id": "frontend_package_devdependencies_types_react_dom",
+      "community": 6,
+      "norm_label": "@types/react-dom"
+    },
+    {
+      "label": "@vitejs/plugin-react",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L25",
+      "id": "frontend_package_devdependencies_vitejs_plugin_react",
+      "community": 6,
+      "norm_label": "@vitejs/plugin-react"
+    },
+    {
+      "label": "eslint",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L26",
+      "id": "frontend_package_devdependencies_eslint",
+      "community": 6,
+      "norm_label": "eslint"
+    },
+    {
+      "label": "eslint-plugin-react-hooks",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L27",
+      "id": "frontend_package_devdependencies_eslint_plugin_react_hooks",
+      "community": 6,
+      "norm_label": "eslint-plugin-react-hooks"
+    },
+    {
+      "label": "eslint-plugin-react-refresh",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L28",
+      "id": "frontend_package_devdependencies_eslint_plugin_react_refresh",
+      "community": 6,
+      "norm_label": "eslint-plugin-react-refresh"
+    },
+    {
+      "label": "globals",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L29",
+      "id": "frontend_package_devdependencies_globals",
+      "community": 6,
+      "norm_label": "globals"
+    },
+    {
+      "label": "vite",
+      "file_type": "code",
+      "source_file": "frontend/package.json",
+      "source_location": "L30",
+      "id": "frontend_package_devdependencies_vite",
+      "community": 6,
+      "norm_label": "vite"
+    },
+    {
+      "label": "vite.config.js",
+      "file_type": "code",
+      "source_file": "frontend/vite.config.js",
+      "source_location": "L1",
+      "id": "frontend_vite_config_js",
+      "community": 9,
+      "norm_label": "vite.config.js"
+    },
+    {
+      "label": "api.js",
+      "file_type": "code",
+      "source_file": "frontend/src/api.js",
+      "source_location": "L1",
+      "id": "frontend_src_api_js",
+      "community": 0,
+      "norm_label": "api.js"
+    },
+    {
+      "label": "fetchKPIs()",
+      "file_type": "code",
+      "source_file": "frontend/src/api.js",
+      "source_location": "L5",
+      "id": "src_api_fetchkpis",
+      "community": 0,
+      "norm_label": "fetchkpis()"
+    },
+    {
+      "label": "fetchInsights()",
+      "file_type": "code",
+      "source_file": "frontend/src/api.js",
+      "source_location": "L10",
+      "id": "src_api_fetchinsights",
+      "community": 0,
+      "norm_label": "fetchinsights()"
+    },
+    {
+      "label": "fetchData()",
+      "file_type": "code",
+      "source_file": "frontend/src/api.js",
+      "source_location": "L15",
+      "id": "src_api_fetchdata",
+      "community": 0,
+      "norm_label": "fetchdata()"
+    },
+    {
+      "label": "sendChatMessage()",
+      "file_type": "code",
+      "source_file": "frontend/src/api.js",
+      "source_location": "L20",
+      "id": "src_api_sendchatmessage",
+      "community": 0,
+      "norm_label": "sendchatmessage()"
+    },
+    {
+      "label": "App.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_app_jsx",
+      "community": 0,
+      "norm_label": "app.jsx"
+    },
+    {
+      "label": "Sidebar()",
+      "file_type": "code",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L10",
+      "id": "src_app_sidebar",
+      "community": 0,
+      "norm_label": "sidebar()"
+    },
+    {
+      "label": "App()",
+      "file_type": "code",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L45",
+      "id": "src_app_app",
+      "community": 0,
+      "norm_label": "app()"
+    },
+    {
+      "label": "main.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/main.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_main_jsx",
+      "community": 0,
+      "norm_label": "main.jsx"
+    },
+    {
+      "label": "AIInsightPanel.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/AIInsightPanel.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_components_aiinsightpanel_jsx",
+      "community": 0,
+      "norm_label": "aiinsightpanel.jsx"
+    },
+    {
+      "label": "AIInsightPanel()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/AIInsightPanel.jsx",
+      "source_location": "L4",
+      "id": "components_aiinsightpanel_aiinsightpanel",
+      "community": 0,
+      "norm_label": "aiinsightpanel()"
+    },
+    {
+      "label": "Charts.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/Charts.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_components_charts_jsx",
+      "community": 0,
+      "norm_label": "charts.jsx"
+    },
+    {
+      "label": "COLORS",
+      "file_type": "code",
+      "source_file": "frontend/src/components/Charts.jsx",
+      "source_location": "L9",
+      "id": "components_charts_colors",
+      "community": 0,
+      "norm_label": "colors"
+    },
+    {
+      "label": "SkillRadarChart()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/Charts.jsx",
+      "source_location": "L11",
+      "id": "components_charts_skillradarchart",
+      "community": 0,
+      "norm_label": "skillradarchart()"
+    },
+    {
+      "label": "SalaryPerformanceScatter()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/Charts.jsx",
+      "source_location": "L30",
+      "id": "components_charts_salaryperformancescatter",
+      "community": 0,
+      "norm_label": "salaryperformancescatter()"
+    },
+    {
+      "label": "ClusterDistributionDonut()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/Charts.jsx",
+      "source_location": "L52",
+      "id": "components_charts_clusterdistributiondonut",
+      "community": 0,
+      "norm_label": "clusterdistributiondonut()"
+    },
+    {
+      "label": "ChatWidget.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ChatWidget.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_components_chatwidget_jsx",
+      "community": 0,
+      "norm_label": "chatwidget.jsx"
+    },
+    {
+      "label": "ChatWidget()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/ChatWidget.jsx",
+      "source_location": "L5",
+      "id": "components_chatwidget_chatwidget",
+      "community": 0,
+      "norm_label": "chatwidget()"
+    },
+    {
+      "label": "KPICards.jsx",
+      "file_type": "code",
+      "source_file": "frontend/src/components/KPICards.jsx",
+      "source_location": "L1",
+      "id": "frontend_src_components_kpicards_jsx",
+      "community": 0,
+      "norm_label": "kpicards.jsx"
+    },
+    {
+      "label": "KPICards()",
+      "file_type": "code",
+      "source_file": "frontend/src/components/KPICards.jsx",
+      "source_location": "L4",
+      "id": "components_kpicards_kpicards",
+      "community": 0,
+      "norm_label": "kpicards()"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/cleaner.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "backend_cleaner_py",
+      "target": "backend_cleaner_clean_data",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/cleaner.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "backend_cleaner_clean_data",
+      "target": "backend_cleaner_py_dataframe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/cleaner.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "backend_cleaner_rationale_5",
+      "target": "backend_cleaner_clean_data",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/pipeline.py",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "backend_pipeline_run_pipeline",
+      "target": "backend_cleaner_clean_data"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/features.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "backend_features_py",
+      "target": "backend_features_generate_features",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/features.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "backend_features_generate_features",
+      "target": "backend_features_py_dataframe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/features.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "backend_features_rationale_5",
+      "target": "backend_features_generate_features",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/pipeline.py",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "backend_pipeline_run_pipeline",
+      "target": "backend_features_generate_features"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "backend_llm_py",
+      "target": "backend_llm_parse_json",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "backend_llm_py",
+      "target": "backend_llm_query_llm",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "backend_llm_py",
+      "target": "backend_llm_generate_section_1_insights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "backend_llm_py",
+      "target": "backend_llm_generate_section_2_insights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L104",
+      "weight": 1.0,
+      "source": "backend_llm_py",
+      "target": "backend_llm_generate_section_3_insights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L125",
+      "weight": 1.0,
+      "source": "backend_llm_py",
+      "target": "backend_llm_generate_section_4_7_insights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L143",
+      "weight": 1.0,
+      "source": "backend_llm_py",
+      "target": "backend_llm_run_all_llm_insights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L174",
+      "weight": 1.0,
+      "source": "backend_llm_py",
+      "target": "backend_llm_generate_chat_response",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "backend_llm_parse_json",
+      "target": "backend_llm_py_str",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "backend_llm_generate_section_1_insights",
+      "target": "backend_llm_parse_json",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L102",
+      "weight": 1.0,
+      "source": "backend_llm_generate_section_2_insights",
+      "target": "backend_llm_parse_json",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L123",
+      "weight": 1.0,
+      "source": "backend_llm_generate_section_3_insights",
+      "target": "backend_llm_parse_json",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L141",
+      "weight": 1.0,
+      "source": "backend_llm_generate_section_4_7_insights",
+      "target": "backend_llm_parse_json",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L192",
+      "weight": 1.0,
+      "source": "backend_llm_generate_chat_response",
+      "target": "backend_llm_parse_json",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "backend_llm_rationale_14",
+      "target": "backend_llm_parse_json",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "backend_llm_query_llm",
+      "target": "backend_llm_py_str",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L174",
+      "weight": 1.0,
+      "source": "backend_llm_generate_chat_response",
+      "target": "backend_llm_py_str",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "backend_llm_query_llm",
+      "target": "bool",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L79",
+      "weight": 1.0,
+      "source": "backend_llm_generate_section_1_insights",
+      "target": "backend_llm_query_llm",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L101",
+      "weight": 1.0,
+      "source": "backend_llm_generate_section_2_insights",
+      "target": "backend_llm_query_llm",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L122",
+      "weight": 1.0,
+      "source": "backend_llm_generate_section_3_insights",
+      "target": "backend_llm_query_llm",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L140",
+      "weight": 1.0,
+      "source": "backend_llm_generate_section_4_7_insights",
+      "target": "backend_llm_query_llm",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L191",
+      "weight": 1.0,
+      "source": "backend_llm_generate_chat_response",
+      "target": "backend_llm_query_llm",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "backend_llm_rationale_24",
+      "target": "backend_llm_query_llm",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "backend_llm_generate_section_1_insights",
+      "target": "backend_llm_py_dataframe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L154",
+      "weight": 1.0,
+      "source": "backend_llm_run_all_llm_insights",
+      "target": "backend_llm_generate_section_1_insights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L55",
+      "weight": 1.0,
+      "source": "backend_llm_rationale_55",
+      "target": "backend_llm_generate_section_1_insights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L82",
+      "weight": 1.0,
+      "source": "backend_llm_generate_section_2_insights",
+      "target": "backend_llm_py_dataframe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L104",
+      "weight": 1.0,
+      "source": "backend_llm_generate_section_3_insights",
+      "target": "backend_llm_py_dataframe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L174",
+      "weight": 1.0,
+      "source": "backend_llm_generate_chat_response",
+      "target": "backend_llm_py_dataframe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L149",
+      "weight": 1.0,
+      "source": "backend_llm_run_all_llm_insights",
+      "target": "backend_llm_py_dataframe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L156",
+      "weight": 1.0,
+      "source": "backend_llm_run_all_llm_insights",
+      "target": "backend_llm_generate_section_2_insights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L83",
+      "weight": 1.0,
+      "source": "backend_llm_rationale_83",
+      "target": "backend_llm_generate_section_2_insights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L158",
+      "weight": 1.0,
+      "source": "backend_llm_run_all_llm_insights",
+      "target": "backend_llm_generate_section_3_insights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L105",
+      "weight": 1.0,
+      "source": "backend_llm_rationale_105",
+      "target": "backend_llm_generate_section_3_insights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L160",
+      "weight": 1.0,
+      "source": "backend_llm_run_all_llm_insights",
+      "target": "backend_llm_generate_section_4_7_insights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L126",
+      "weight": 1.0,
+      "source": "backend_llm_rationale_126",
+      "target": "backend_llm_generate_section_4_7_insights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/llm.py",
+      "source_location": "L175",
+      "weight": 1.0,
+      "source": "backend_llm_rationale_175",
+      "target": "backend_llm_generate_chat_response",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/main.py",
+      "source_location": "L84",
+      "weight": 1.0,
+      "source": "backend_main_chat",
+      "target": "backend_llm_generate_chat_response"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/main.py",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "backend_main_py",
+      "target": "backend_main_chatrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/main.py",
+      "source_location": "L36",
+      "weight": 1.0,
+      "source": "backend_main_py",
+      "target": "backend_main_get_data",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/main.py",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "backend_main_py",
+      "target": "backend_main_get_kpis",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/main.py",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "backend_main_py",
+      "target": "backend_main_get_insights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/main.py",
+      "source_location": "L79",
+      "weight": 1.0,
+      "source": "backend_main_py",
+      "target": "backend_main_chat",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "inherits",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/main.py",
+      "source_location": "L32",
+      "weight": 1.0,
+      "source": "backend_main_chatrequest",
+      "target": "basemodel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/main.py",
+      "source_location": "L79",
+      "weight": 1.0,
+      "source": "backend_main_chat",
+      "target": "backend_main_chatrequest",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/main.py",
+      "source_location": "L37",
+      "weight": 1.0,
+      "source": "backend_main_rationale_37",
+      "target": "backend_main_get_data",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/main.py",
+      "source_location": "L46",
+      "weight": 1.0,
+      "source": "backend_main_rationale_46",
+      "target": "backend_main_get_kpis",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/main.py",
+      "source_location": "L64",
+      "weight": 1.0,
+      "source": "backend_main_rationale_64",
+      "target": "backend_main_get_insights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/main.py",
+      "source_location": "L80",
+      "weight": 1.0,
+      "source": "backend_main_rationale_80",
+      "target": "backend_main_chat",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "backend_models_py",
+      "target": "backend_models_run_ols_regression",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "backend_models_py",
+      "target": "backend_models_run_kmeans_clustering",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "backend_models_py",
+      "target": "backend_models_run_attrition_prediction",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L76",
+      "weight": 1.0,
+      "source": "backend_models_py",
+      "target": "backend_models_run_anomaly_detection",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L93",
+      "weight": 1.0,
+      "source": "backend_models_py",
+      "target": "backend_models_run_compensation_equity",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L121",
+      "weight": 1.0,
+      "source": "backend_models_py",
+      "target": "backend_models_run_all_models",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "backend_models_run_ols_regression",
+      "target": "backend_models_py_dataframe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "backend_models_run_ols_regression",
+      "target": "backend_models_py_str",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "backend_models_run_ols_regression",
+      "target": "float",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L128",
+      "weight": 1.0,
+      "source": "backend_models_run_all_models",
+      "target": "backend_models_run_ols_regression",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "backend_models_rationale_11",
+      "target": "backend_models_run_ols_regression",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "backend_models_run_kmeans_clustering",
+      "target": "backend_models_py_dataframe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "backend_models_run_attrition_prediction",
+      "target": "backend_models_py_dataframe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L76",
+      "weight": 1.0,
+      "source": "backend_models_run_anomaly_detection",
+      "target": "backend_models_py_dataframe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "return_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L93",
+      "weight": 1.0,
+      "source": "backend_models_run_compensation_equity",
+      "target": "backend_models_py_dataframe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L121",
+      "weight": 1.0,
+      "source": "backend_models_run_all_models",
+      "target": "backend_models_py_dataframe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "source": "backend_models_run_attrition_prediction",
+      "target": "backend_models_py_str",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L121",
+      "weight": 1.0,
+      "source": "backend_models_run_all_models",
+      "target": "backend_models_py_str",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L73",
+      "weight": 1.0,
+      "source": "backend_models_run_attrition_prediction",
+      "target": "float",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L131",
+      "weight": 1.0,
+      "source": "backend_models_run_all_models",
+      "target": "backend_models_run_kmeans_clustering",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "backend_models_rationale_39",
+      "target": "backend_models_run_kmeans_clustering",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L134",
+      "weight": 1.0,
+      "source": "backend_models_run_all_models",
+      "target": "backend_models_run_attrition_prediction",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "backend_models_rationale_52",
+      "target": "backend_models_run_attrition_prediction",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L137",
+      "weight": 1.0,
+      "source": "backend_models_run_all_models",
+      "target": "backend_models_run_anomaly_detection",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L77",
+      "weight": 1.0,
+      "source": "backend_models_rationale_77",
+      "target": "backend_models_run_anomaly_detection",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L140",
+      "weight": 1.0,
+      "source": "backend_models_run_all_models",
+      "target": "backend_models_run_compensation_equity",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L94",
+      "weight": 1.0,
+      "source": "backend_models_rationale_94",
+      "target": "backend_models_run_compensation_equity",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "generic_arg",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L121",
+      "weight": 1.0,
+      "source": "backend_models_run_all_models",
+      "target": "any",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/models.py",
+      "source_location": "L122",
+      "weight": 1.0,
+      "source": "backend_models_rationale_122",
+      "target": "backend_models_run_all_models",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "backend/pipeline.py",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "backend_pipeline_run_pipeline",
+      "target": "backend_models_run_all_models"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/pipeline.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "backend_pipeline_py",
+      "target": "backend_pipeline_run_pipeline",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/pipeline.py",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "backend_pipeline_run_pipeline",
+      "target": "backend_pipeline_py_str",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/pipeline.py",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "backend_pipeline_rationale_10",
+      "target": "backend_pipeline_run_pipeline",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/profiler.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "backend_profiler_py",
+      "target": "backend_profiler_generate_profile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/profiler.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "backend_profiler_generate_profile",
+      "target": "backend_profiler_py_dataframe",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "context": "parameter_type",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/profiler.py",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "backend_profiler_generate_profile",
+      "target": "backend_profiler_py_str",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "rationale_for",
+      "confidence": "EXTRACTED",
+      "source_file": "backend/profiler.py",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "backend_profiler_rationale_5",
+      "target": "backend_profiler_generate_profile",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "frontend_package_json",
+      "target": "frontend_package_name",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_package_json",
+      "target": "frontend_package_private",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_package_json",
+      "target": "frontend_package_version",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_package_json",
+      "target": "frontend_package_type",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "frontend_package_json",
+      "target": "frontend_package_scripts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "frontend_package_json",
+      "target": "frontend_package_dependencies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L21",
+      "weight": 1.0,
+      "source": "frontend_package_json",
+      "target": "frontend_package_devdependencies",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "frontend_package_scripts",
+      "target": "frontend_package_scripts_dev",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L8",
+      "weight": 1.0,
+      "source": "frontend_package_scripts",
+      "target": "frontend_package_scripts_build",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "frontend_package_scripts",
+      "target": "frontend_package_scripts_lint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "frontend_package_scripts",
+      "target": "frontend_package_scripts_preview",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L13",
+      "weight": 1.0,
+      "source": "frontend_package_dependencies",
+      "target": "frontend_package_dependencies_axios",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L14",
+      "weight": 1.0,
+      "source": "frontend_package_dependencies",
+      "target": "frontend_package_dependencies_lucide_react",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "frontend_package_dependencies",
+      "target": "frontend_package_dependencies_plotly_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L16",
+      "weight": 1.0,
+      "source": "frontend_package_dependencies",
+      "target": "frontend_package_dependencies_react",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L17",
+      "weight": 1.0,
+      "source": "frontend_package_dependencies",
+      "target": "frontend_package_dependencies_react_dom",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L18",
+      "weight": 1.0,
+      "source": "frontend_package_dependencies",
+      "target": "frontend_package_dependencies_react_plotly_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "frontend_package_dependencies",
+      "target": "frontend_package_dependencies_recharts",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L22",
+      "weight": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_eslint_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L23",
+      "weight": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_types_react",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L24",
+      "weight": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_types_react_dom",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L25",
+      "weight": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_vitejs_plugin_react",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_eslint",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L27",
+      "weight": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_eslint_plugin_react_hooks",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L28",
+      "weight": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_eslint_plugin_react_refresh",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L29",
+      "weight": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_globals",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/package.json",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "frontend_package_devdependencies",
+      "target": "frontend_package_devdependencies_vite",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/api.js",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_src_api_js",
+      "target": "src_api_fetchkpis",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/api.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "frontend_src_api_js",
+      "target": "src_api_fetchinsights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/api.js",
+      "source_location": "L15",
+      "weight": 1.0,
+      "source": "frontend_src_api_js",
+      "target": "src_api_fetchdata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/api.js",
+      "source_location": "L20",
+      "weight": 1.0,
+      "source": "frontend_src_api_js",
+      "target": "src_api_sendchatmessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "frontend_src_api_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ChatWidget.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_components_chatwidget_jsx",
+      "target": "frontend_src_api_js",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "src_api_fetchkpis",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "src_api_fetchinsights",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L2",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "src_api_fetchdata",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ChatWidget.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_components_chatwidget_jsx",
+      "target": "src_api_sendchatmessage",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "frontend_src_components_kpicards_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L3",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "components_kpicards_kpicards",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "frontend_src_components_aiinsightpanel_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "components_aiinsightpanel_aiinsightpanel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "frontend_src_components_charts_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "components_charts_skillradarchart",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "components_charts_salaryperformancescatter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "components_charts_clusterdistributiondonut",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "frontend_src_components_chatwidget_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L6",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "components_chatwidget_chatwidget",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L10",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "src_app_sidebar",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/App.jsx",
+      "source_location": "L45",
+      "weight": 1.0,
+      "source": "frontend_src_app_jsx",
+      "target": "src_app_app",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/main.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_main_jsx",
+      "target": "frontend_src_app_jsx",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/AIInsightPanel.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_components_aiinsightpanel_jsx",
+      "target": "components_aiinsightpanel_aiinsightpanel",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/Charts.jsx",
+      "source_location": "L9",
+      "weight": 1.0,
+      "source": "frontend_src_components_charts_jsx",
+      "target": "components_charts_colors",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/Charts.jsx",
+      "source_location": "L11",
+      "weight": 1.0,
+      "source": "frontend_src_components_charts_jsx",
+      "target": "components_charts_skillradarchart",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/Charts.jsx",
+      "source_location": "L30",
+      "weight": 1.0,
+      "source": "frontend_src_components_charts_jsx",
+      "target": "components_charts_salaryperformancescatter",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/Charts.jsx",
+      "source_location": "L52",
+      "weight": 1.0,
+      "source": "frontend_src_components_charts_jsx",
+      "target": "components_charts_clusterdistributiondonut",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/ChatWidget.jsx",
+      "source_location": "L5",
+      "weight": 1.0,
+      "source": "frontend_src_components_chatwidget_jsx",
+      "target": "components_chatwidget_chatwidget",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/src/components/KPICards.jsx",
+      "source_location": "L4",
+      "weight": 1.0,
+      "source": "frontend_src_components_kpicards_jsx",
+      "target": "components_kpicards_kpicards",
+      "confidence_score": 1.0
+    }
+  ],
+  "hyperedges": []
+}

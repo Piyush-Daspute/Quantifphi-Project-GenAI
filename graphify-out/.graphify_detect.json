@@ -1,0 +1,44 @@
+﻿{
+    "files": {
+        "code": [
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\backend\\cleaner.py",
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\backend\\features.py",
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\backend\\llm.py",
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\backend\\main.py",
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\backend\\models.py",
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\backend\\pipeline.py",
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\backend\\profiler.py",
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\frontend\\eslint.config.js",
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\frontend\\package.json",
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\frontend\\vite.config.js",
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\frontend\\src\\api.js",
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\frontend\\src\\App.jsx",
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\frontend\\src\\main.jsx",
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\frontend\\src\\components\\AIInsightPanel.jsx",
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\frontend\\src\\components\\Charts.jsx",
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\frontend\\src\\components\\ChatWidget.jsx",
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\frontend\\src\\components\\KPICards.jsx"
+        ],
+        "document": [
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\graphify-out\\converted\\Gen AI - Data Analytics - Usecase (1)_60581d42.md",
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\frontend\\index.html",
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\frontend\\README.md"
+        ],
+        "paper": [],
+        "image": [
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\frontend\\public\\favicon.svg",
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\frontend\\public\\icons.svg",
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\frontend\\src\\assets\\hero.png",
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\frontend\\src\\assets\\react.svg",
+            "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi\\frontend\\src\\assets\\vite.svg"
+        ],
+        "video": []
+    },
+    "total_files": 25,
+    "total_words": 7069,
+    "needs_graph": false,
+    "warning": "Corpus is ~7,069 words - fits in a single context window. You may not need a graph.",
+    "skipped_sensitive": [],
+    "graphifyignore_patterns": 12,
+    "scan_root": "C:\\Users\\Piyush Daspute\\OneDrive\\Desktop\\Projects\\Quantiphi"
+}

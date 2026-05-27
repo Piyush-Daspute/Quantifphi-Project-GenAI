@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Node
+node_modules/
+dist/
+.vite/
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+
+# Do NOT ignore data files
+!backend/data/*.csv
+!backend/data/*.xlsx
+!backend/data/*.json

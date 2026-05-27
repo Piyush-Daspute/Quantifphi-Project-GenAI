@@ -1,0 +1,275 @@
+{
+  "communities": {
+    "0": [
+      "components_aiinsightpanel_aiinsightpanel",
+      "components_charts_clusterdistributiondonut",
+      "components_charts_colors",
+      "components_charts_salaryperformancescatter",
+      "components_charts_skillradarchart",
+      "components_chatwidget_chatwidget",
+      "components_kpicards_kpicards",
+      "frontend_src_api_js",
+      "frontend_src_app_jsx",
+      "frontend_src_components_aiinsightpanel_jsx",
+      "frontend_src_components_charts_jsx",
+      "frontend_src_components_chatwidget_jsx",
+      "frontend_src_components_kpicards_jsx",
+      "frontend_src_main_jsx",
+      "src_api_fetchdata",
+      "src_api_fetchinsights",
+      "src_api_fetchkpis",
+      "src_api_sendchatmessage",
+      "src_app_app",
+      "src_app_sidebar"
+    ],
+    "1": [
+      "backend_llm_generate_chat_response",
+      "backend_llm_generate_section_1_insights",
+      "backend_llm_generate_section_2_insights",
+      "backend_llm_generate_section_3_insights",
+      "backend_llm_generate_section_4_7_insights",
+      "backend_llm_parse_json",
+      "backend_llm_py",
+      "backend_llm_py_dataframe",
+      "backend_llm_py_str",
+      "backend_llm_query_llm",
+      "backend_llm_rationale_105",
+      "backend_llm_rationale_126",
+      "backend_llm_rationale_14",
+      "backend_llm_rationale_175",
+      "backend_llm_rationale_24",
+      "backend_llm_rationale_55",
+      "backend_llm_rationale_83",
+      "backend_llm_run_all_llm_insights",
+      "bool"
+    ],
+    "2": [
+      "frontend_package_dependencies",
+      "frontend_package_dependencies_axios",
+      "frontend_package_dependencies_lucide_react",
+      "frontend_package_dependencies_plotly_js",
+      "frontend_package_dependencies_react",
+      "frontend_package_dependencies_react_dom",
+      "frontend_package_dependencies_react_plotly_js",
+      "frontend_package_dependencies_recharts",
+      "frontend_package_json",
+      "frontend_package_name",
+      "frontend_package_private",
+      "frontend_package_scripts",
+      "frontend_package_scripts_build",
+      "frontend_package_scripts_dev",
+      "frontend_package_scripts_lint",
+      "frontend_package_scripts_preview",
+      "frontend_package_type",
+      "frontend_package_version"
+    ],
+    "3": [
+      "any",
+      "backend_models_py",
+      "backend_models_py_dataframe",
+      "backend_models_py_str",
+      "backend_models_rationale_11",
+      "backend_models_rationale_122",
+      "backend_models_rationale_39",
+      "backend_models_rationale_52",
+      "backend_models_rationale_77",
+      "backend_models_rationale_94",
+      "backend_models_run_all_models",
+      "backend_models_run_anomaly_detection",
+      "backend_models_run_attrition_prediction",
+      "backend_models_run_compensation_equity",
+      "backend_models_run_kmeans_clustering",
+      "backend_models_run_ols_regression",
+      "float"
+    ],
+    "4": [
+      "backend_cleaner_clean_data",
+      "backend_cleaner_py",
+      "backend_cleaner_py_dataframe",
+      "backend_cleaner_rationale_5",
+      "backend_features_generate_features",
+      "backend_features_py",
+      "backend_features_py_dataframe",
+      "backend_features_rationale_5",
+      "backend_pipeline_py",
+      "backend_pipeline_py_str",
+      "backend_pipeline_rationale_10",
+      "backend_pipeline_run_pipeline"
+    ],
+    "5": [
+      "backend_main_chat",
+      "backend_main_chatrequest",
+      "backend_main_get_data",
+      "backend_main_get_insights",
+      "backend_main_get_kpis",
+      "backend_main_py",
+      "backend_main_rationale_37",
+      "backend_main_rationale_46",
+      "backend_main_rationale_64",
+      "backend_main_rationale_80",
+      "basemodel"
+    ],
+    "6": [
+      "frontend_package_devdependencies",
+      "frontend_package_devdependencies_eslint",
+      "frontend_package_devdependencies_eslint_js",
+      "frontend_package_devdependencies_eslint_plugin_react_hooks",
+      "frontend_package_devdependencies_eslint_plugin_react_refresh",
+      "frontend_package_devdependencies_globals",
+      "frontend_package_devdependencies_types_react",
+      "frontend_package_devdependencies_types_react_dom",
+      "frontend_package_devdependencies_vite",
+      "frontend_package_devdependencies_vitejs_plugin_react"
+    ],
+    "7": [
+      "backend_profiler_generate_profile",
+      "backend_profiler_py",
+      "backend_profiler_py_dataframe",
+      "backend_profiler_py_str",
+      "backend_profiler_rationale_5"
+    ],
+    "8": [
+      "frontend_eslint_config_js"
+    ],
+    "9": [
+      "frontend_vite_config_js"
+    ]
+  },
+  "cohesion": {
+    "0": 0.15789473684210525,
+    "1": 0.2222222222222222,
+    "2": 0.1111111111111111,
+    "3": 0.21323529411764705,
+    "4": 0.16666666666666666,
+    "5": 0.2,
+    "6": 0.2,
+    "7": 0.4,
+    "8": 1.0,
+    "9": 1.0
+  },
+  "gods": [
+    {
+      "id": "backend_models_run_all_models",
+      "label": "run_all_models()",
+      "degree": 11
+    },
+    {
+      "id": "backend_llm_query_llm",
+      "label": "query_llm()",
+      "degree": 9
+    },
+    {
+      "id": "backend_llm_parse_json",
+      "label": "parse_json()",
+      "degree": 8
+    },
+    {
+      "id": "backend_llm_generate_chat_response",
+      "label": "generate_chat_response()",
+      "degree": 7
+    },
+    {
+      "id": "backend_llm_generate_section_1_insights",
+      "label": "generate_section_1_insights()",
+      "degree": 6
+    },
+    {
+      "id": "backend_llm_generate_section_2_insights",
+      "label": "generate_section_2_insights()",
+      "degree": 6
+    },
+    {
+      "id": "backend_llm_generate_section_3_insights",
+      "label": "generate_section_3_insights()",
+      "degree": 6
+    },
+    {
+      "id": "backend_llm_run_all_llm_insights",
+      "label": "run_all_llm_insights()",
+      "degree": 6
+    },
+    {
+      "id": "backend_models_run_ols_regression",
+      "label": "run_ols_regression()",
+      "degree": 6
+    },
+    {
+      "id": "backend_models_py_dataframe",
+      "label": "DataFrame",
+      "degree": 6
+    }
+  ],
+  "surprises": [
+    {
+      "source": "chat()",
+      "target": "generate_chat_response()",
+      "source_files": [
+        "backend/main.py",
+        "backend/llm.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "run_pipeline()",
+      "target": "run_all_models()",
+      "source_files": [
+        "backend/pipeline.py",
+        "backend/models.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source; bridges separate communities"
+    },
+    {
+      "source": "run_pipeline()",
+      "target": "clean_data()",
+      "source_files": [
+        "backend/pipeline.py",
+        "backend/cleaner.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source"
+    },
+    {
+      "source": "run_pipeline()",
+      "target": "generate_features()",
+      "source_files": [
+        "backend/pipeline.py",
+        "backend/features.py"
+      ],
+      "confidence": "INFERRED",
+      "relation": "calls",
+      "why": "inferred connection - not explicitly stated in source"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `run_all_models()` connect `Community 3` to `Community 4`?",
+      "why": "High betweenness centrality (0.038) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `run_pipeline()` connect `Community 4` to `Community 3`?",
+      "why": "High betweenness centrality (0.036) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `generate_chat_response()` connect `Community 1` to `Community 5`?",
+      "why": "High betweenness centrality (0.035) - this node is a cross-community bridge."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `DataFrame`, `Cleans and normalizes the employee dataset.`, `DataFrame` to the rest of the system?",
+      "why": "53 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 2` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.1111111111111111 - nodes in this community are weakly interconnected."
+    }
+  ]
+}

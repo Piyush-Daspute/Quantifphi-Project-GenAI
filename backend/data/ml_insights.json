@@ -1,0 +1,47 @@
+{
+    "regression_weights": {
+        "Leadership_Qualities_Rating": 0.007100397955319741,
+        "Technical_Skills_Rating": 0.0015777186816889506,
+        "Communication_Skills_Rating": 0.11666567586581636,
+        "Problem_Solving_Skills_Rating": -0.016245095806470385,
+        "Teamwork_Skills_Rating": 0.0027049525746213453,
+        "Initiative_Rating": 0.0358879662169746,
+        "Adaptability_Rating": -0.06371686410180553,
+        "Creativity_Rating": 0.04735520611715209,
+        "Strategic_Thinking_Rating": -0.05961885819683928
+    },
+    "attrition_drivers": {
+        "Annual_Salary_Increase_Percentage": 0.02068631909787655,
+        "Employee_Annual_Salary_Adjustment": 0.019722402095794678,
+        "Teamwork_Skills_Rating": 0.019322790205478668,
+        "Employee_Problem_Solving_Capabilities": 0.018358202651143074,
+        "Conflict_Resolution_Cases": 0.018336009234189987,
+        "Feedback_From_Colleagues": 0.017986875027418137,
+        "Mentor_Rating": 0.01793130487203598,
+        "Initiative_Rating": 0.017903590574860573,
+        "Telecommuting_Days_Per_Week": 0.01783852092921734,
+        "Strategic_Thinking_Rating": 0.01770723983645439,
+        "Employee_Job_Rotation_Experience": 0.017528057098388672,
+        "Employee_Travel_Allowance": 0.01746872439980507,
+        "Leadership_Qualities_Rating": 0.017368795350193977,
+        "Employee_Career_Progression_Plan": 0.01732330024242401,
+        "Time_to_Hire": 0.017309855669736862
+    },
+    "project_drivers": {
+        "Feedback_From_Colleagues": 0.022024067118763924,
+        "Employee_Stakeholder_Management_Skills": 0.01994829624891281,
+        "Performance_Bonus_Percentage": 0.01976717822253704,
+        "manager_span_of_control": 0.019655326381325722,
+        "Internship_Duration": 0.019318820908665657,
+        "Technical_Skills_Rating": 0.01915164105594158,
+        "Telecommuting_Days_Per_Week": 0.01866789162158966,
+        "Employee_Savings_Plans": 0.018225757405161858,
+        "Future Date": 0.018164146691560745,
+        "Work_Hours_Per_Week": 0.018125062808394432,
+        "Feedback_From_Supervisors": 0.018091702833771706,
+        "Employee_Compensation_Benefits": 0.018038488924503326,
+        "Employee_Organizational_Culture_Fit": 0.017908824607729912,
+        "Employee_Training_Cost_Budget": 0.01783706620335579,
+        "Peer_Reviews": 0.01770097203552723
+    }
+}

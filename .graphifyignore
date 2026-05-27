@@ -1,0 +1,19 @@
+# .graphifyignore
+node_modules/
+dist/
+*.generated.py
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Data Files (to prevent processing large files)
+*.csv
+*.xlsx
+backend/data/
+
+# Frontend Build
+frontend/dist/
